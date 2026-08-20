@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const fmt = (d) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+---
+
+<BaseLayout title="GeciGroup — content platform">
+  <h1>GeciGroup content platform</h1>
+  <p>
+    A deliberately boring, low-cost publishing stack: a static site generated with
+    Astro, content versioned in git, and pages served free from GitHub Pages.
+    This page lists everything published through the pipeline.
+  </p>
+
+  <h2>Posts</h2>
+  {posts.length === 0 ? (
+    <p>No posts yet.</p>
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li>
+          <a href={`${import.meta.env.BASE_URL}/blog/${post.id}/`}>{post.data.title}</a>
+          <time datetime={post.data.pubDate.toISOString()}>{fmt(post.data.pubDate)}</time>
+          <p class="excerpt">{post.data.description}</p>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  <style>
+    .post-list { list-style: none; padding: 0; }
+    .post-list li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+    .post-list a { font-size: 1.1rem; font-weight: 600; }
+    .post-list time { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.15rem; }
+    .excerpt { margin: 0.4rem 0 0; color: var(--muted); }
+  </style>
+</BaseLayout>

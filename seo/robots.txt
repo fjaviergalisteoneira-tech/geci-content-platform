@@ -1,0 +1,10 @@
+# robots.txt for https://www.example-content.co
+User-agent: *
+Allow: /
+
+# Keep low-value / duplicate surfaces out of the index
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /search
+
+Sitemap: https://www.example-content.co/sitemap.xml

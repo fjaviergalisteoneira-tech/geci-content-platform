@@ -1,0 +1,39 @@
+{
+  "$comment": "Source of truth for URLs that should be crawlable. In production this is generated from the CMS/content pipeline (Week 2). Seeded here with the launch content so the sitemap generator produces real output today.",
+  "pages": [
+    { "path": "/", "type": "website", "title": "The Content Co", "changefreq": "daily", "priority": 1.0, "lastmod": "2026-08-19" },
+    { "path": "/about", "type": "page", "title": "About", "changefreq": "monthly", "priority": 0.5, "lastmod": "2026-08-05" },
+    { "path": "/archive", "type": "page", "title": "Archive", "changefreq": "weekly", "priority": 0.6, "lastmod": "2026-08-18" },
+    { "path": "/subscribe", "type": "page", "title": "Subscribe", "changefreq": "monthly", "priority": 0.7, "lastmod": "2026-08-05" }
+  ],
+  "posts": [
+    {
+      "path": "/p/why-content-businesses-compound",
+      "type": "article",
+      "title": "Why Content Businesses Compound",
+      "description": "The economics of owned audience, and why every published post is a permanent, appreciating asset.",
+      "author": "Founding Team",
+      "datePublished": "2026-08-12",
+      "dateModified": "2026-08-12",
+      "image": "/assets/posts/compound.png",
+      "tags": ["strategy", "audience"],
+      "changefreq": "monthly",
+      "priority": 0.8,
+      "lastmod": "2026-08-12"
+    },
+    {
+      "path": "/p/the-first-1000-subscribers",
+      "type": "article",
+      "title": "The First 1,000 Subscribers",
+      "description": "A concrete playbook for going from zero to a thousand engaged readers without paid acquisition.",
+      "author": "Founding Team",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-08-19",
+      "image": "/assets/posts/first-1000.png",
+      "tags": ["growth", "playbook"],
+      "changefreq": "monthly",
+      "priority": 0.8,
+      "lastmod": "2026-08-19"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "GeciGroup content platform" } = Astro.props;
+const year = 2026;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href={import.meta.env.BASE_URL}>GeciGroup</a>
+      <span class="tag">content platform · working title</span>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© {year} GeciGroup · Built with Astro · Published on GitHub Pages</p>
+    </footer>
+
+    <style is:global>
+      :root {
+        --ink: #16181d;
+        --muted: #5b6169;
+        --accent: #2b6cb0;
+        --bg: #ffffff;
+        --line: #e6e8eb;
+      }
+      * { box-sizing: border-box; }
+      html { color-scheme: light dark; }
+      body {
+        margin: 0;
+        font: 17px/1.65 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+      }
+      .site-header {
+        display: flex;
+        align-items: baseline;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        padding: 1.25rem 1.5rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+      .tag { color: var(--muted); font-size: 0.85rem; }
+      main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.5rem; }
+      a { color: var(--accent); }
+      h1 { line-height: 1.2; }
+      footer {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+        border-top: 1px solid var(--line);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root { --ink: #e8eaed; --muted: #9aa0a6; --bg: #16181d; --line: #2a2d33; --accent: #7aa7d8; }
+      }
+    </style>
+  </body>
+</html>

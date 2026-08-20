@@ -1,0 +1,23 @@
+{
+  "name": "gec-distribution",
+  "version": "1.0.0",
+  "description": "Distribution automation for the content platform: RSS/JSON syndication + newsletter capture and send pipeline, auto-triggered by new published posts. Zero runtime dependencies (Node stdlib only).",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "dist": "./src/cli.js"
+  },
+  "scripts": {
+    "build-feeds": "node src/cli.js build-feeds",
+    "distribute": "node src/cli.js distribute",
+    "watch": "node src/cli.js watch",
+    "serve": "node src/server.js",
+    "status": "node src/cli.js status",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

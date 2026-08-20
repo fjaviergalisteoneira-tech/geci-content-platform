@@ -1,0 +1,30 @@
+{
+  "$comment": "Single source of truth for SEO/analytics instrumentation. Replace the placeholder values (siteUrl, brand, social handles, GSC/analytics ids) with the real ones once the production domain is provisioned. Everything in seo/, analytics/ and performance/ reads from this file.",
+  "brand": {
+    "name": "The Content Co",
+    "legalName": "The Content Co, Inc.",
+    "tagline": "Deeply-reported writing on the business of building.",
+    "logoPath": "/assets/logo.png",
+    "defaultShareImage": "/assets/og-default.png"
+  },
+  "siteUrl": "https://www.example-content.co",
+  "locale": "en_US",
+  "social": {
+    "twitter": "@thecontentco",
+    "twitterUrl": "https://twitter.com/thecontentco",
+    "linkedin": "https://www.linkedin.com/company/thecontentco",
+    "rss": "/feed.xml"
+  },
+  "searchConsole": {
+    "$comment": "Set 'verificationToken' to the content= value Google gives you for the HTML meta-tag verification method. Leave blank until the property is created.",
+    "verificationToken": "",
+    "sitemapUrl": "/sitemap.xml"
+  },
+  "analytics": {
+    "$comment": "provider is informational; the tracker in analytics/track.js is self-hosted and posts to ingestEndpoint. Swap in GA4/Plausible ids here if you also load a third-party tag.",
+    "provider": "self-hosted",
+    "ingestEndpoint": "/api/collect",
+    "ga4MeasurementId": "",
+    "respectDoNotTrack": true
+  }
+}

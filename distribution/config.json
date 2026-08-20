@@ -1,0 +1,28 @@
+{
+  "site": {
+    "title": "The Content Business",
+    "description": "Essays and updates on building a content business, one week at a time.",
+    "url": "https://example.com",
+    "language": "en-us",
+    "author": "Editorial Team",
+    "email": "hello@example.com"
+  },
+  "feeds": {
+    "maxItems": 50,
+    "rssPath": "feed.xml",
+    "jsonPath": "feed.json"
+  },
+  "newsletter": {
+    "fromName": "The Content Business",
+    "fromEmail": "newsletter@example.com",
+    "replyTo": "hello@example.com",
+    "subjectPrefix": "",
+    "requireDoubleOptIn": false,
+    "adapter": "file"
+  },
+  "paths": {
+    "content": "content/posts",
+    "public": "public",
+    "data": "data"
+  }
+}

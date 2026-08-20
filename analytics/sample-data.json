@@ -1,0 +1,409 @@
+{
+  "generatedAt": "2026-08-20T00:00:00Z",
+  "range": {
+    "start": "2026-07-21",
+    "end": "2026-08-19",
+    "label": "Last 30 days"
+  },
+  "totals": {
+    "pageviews": 12917,
+    "visitors": 6627,
+    "subscribers": 309,
+    "subscribersDelta": 129,
+    "avgTimeOnPageSec": 103
+  },
+  "traffic": [
+    {
+      "date": "2026-07-21",
+      "pageviews": 309,
+      "visitors": 176
+    },
+    {
+      "date": "2026-07-22",
+      "pageviews": 406,
+      "visitors": 232
+    },
+    {
+      "date": "2026-07-23",
+      "pageviews": 292,
+      "visitors": 151
+    },
+    {
+      "date": "2026-07-24",
+      "pageviews": 399,
+      "visitors": 204
+    },
+    {
+      "date": "2026-07-25",
+      "pageviews": 295,
+      "visitors": 158
+    },
+    {
+      "date": "2026-07-26",
+      "pageviews": 216,
+      "visitors": 118
+    },
+    {
+      "date": "2026-07-27",
+      "pageviews": 364,
+      "visitors": 179
+    },
+    {
+      "date": "2026-07-28",
+      "pageviews": 510,
+      "visitors": 242
+    },
+    {
+      "date": "2026-07-29",
+      "pageviews": 511,
+      "visitors": 260
+    },
+    {
+      "date": "2026-07-30",
+      "pageviews": 445,
+      "visitors": 203
+    },
+    {
+      "date": "2026-07-31",
+      "pageviews": 548,
+      "visitors": 264
+    },
+    {
+      "date": "2026-08-01",
+      "pageviews": 257,
+      "visitors": 124
+    },
+    {
+      "date": "2026-08-02",
+      "pageviews": 298,
+      "visitors": 141
+    },
+    {
+      "date": "2026-08-03",
+      "pageviews": 476,
+      "visitors": 274
+    },
+    {
+      "date": "2026-08-04",
+      "pageviews": 429,
+      "visitors": 213
+    },
+    {
+      "date": "2026-08-05",
+      "pageviews": 558,
+      "visitors": 297
+    },
+    {
+      "date": "2026-08-06",
+      "pageviews": 532,
+      "visitors": 261
+    },
+    {
+      "date": "2026-08-07",
+      "pageviews": 448,
+      "visitors": 212
+    },
+    {
+      "date": "2026-08-08",
+      "pageviews": 269,
+      "visitors": 139
+    },
+    {
+      "date": "2026-08-09",
+      "pageviews": 260,
+      "visitors": 147
+    },
+    {
+      "date": "2026-08-10",
+      "pageviews": 669,
+      "visitors": 306
+    },
+    {
+      "date": "2026-08-11",
+      "pageviews": 460,
+      "visitors": 261
+    },
+    {
+      "date": "2026-08-12",
+      "pageviews": 580,
+      "visitors": 326
+    },
+    {
+      "date": "2026-08-13",
+      "pageviews": 508,
+      "visitors": 235
+    },
+    {
+      "date": "2026-08-14",
+      "pageviews": 559,
+      "visitors": 322
+    },
+    {
+      "date": "2026-08-15",
+      "pageviews": 301,
+      "visitors": 158
+    },
+    {
+      "date": "2026-08-16",
+      "pageviews": 323,
+      "visitors": 170
+    },
+    {
+      "date": "2026-08-17",
+      "pageviews": 538,
+      "visitors": 268
+    },
+    {
+      "date": "2026-08-18",
+      "pageviews": 476,
+      "visitors": 235
+    },
+    {
+      "date": "2026-08-19",
+      "pageviews": 681,
+      "visitors": 351
+    }
+  ],
+  "topContent": [
+    {
+      "path": "/p/the-first-1000-subscribers",
+      "title": "The First 1,000 Subscribers",
+      "pageviews": 4392,
+      "avgTimeSec": 214
+    },
+    {
+      "path": "/p/why-content-businesses-compound",
+      "title": "Why Content Businesses Compound",
+      "pageviews": 3488,
+      "avgTimeSec": 198
+    },
+    {
+      "path": "/",
+      "title": "Home",
+      "pageviews": 2325,
+      "avgTimeSec": 42
+    },
+    {
+      "path": "/archive",
+      "title": "Archive",
+      "pageviews": 1421,
+      "avgTimeSec": 58
+    },
+    {
+      "path": "/subscribe",
+      "title": "Subscribe",
+      "pageviews": 775,
+      "avgTimeSec": 71
+    },
+    {
+      "path": "/about",
+      "title": "About",
+      "pageviews": 517,
+      "avgTimeSec": 36
+    }
+  ],
+  "referrers": [
+    {
+      "source": "(direct)",
+      "visitors": 2054
+    },
+    {
+      "source": "news.ycombinator.com",
+      "visitors": 1259
+    },
+    {
+      "source": "google.com",
+      "visitors": 1127
+    },
+    {
+      "source": "twitter.com",
+      "visitors": 795
+    },
+    {
+      "source": "linkedin.com",
+      "visitors": 530
+    },
+    {
+      "source": "reddit.com",
+      "visitors": 464
+    },
+    {
+      "source": "newsletter (email)",
+      "visitors": 398
+    }
+  ],
+  "subscribers": [
+    {
+      "date": "2026-07-21",
+      "total": 184,
+      "new": 4
+    },
+    {
+      "date": "2026-07-22",
+      "total": 188,
+      "new": 4
+    },
+    {
+      "date": "2026-07-23",
+      "total": 191,
+      "new": 3
+    },
+    {
+      "date": "2026-07-24",
+      "total": 195,
+      "new": 4
+    },
+    {
+      "date": "2026-07-25",
+      "total": 197,
+      "new": 2
+    },
+    {
+      "date": "2026-07-26",
+      "total": 200,
+      "new": 3
+    },
+    {
+      "date": "2026-07-27",
+      "total": 205,
+      "new": 5
+    },
+    {
+      "date": "2026-07-28",
+      "total": 211,
+      "new": 6
+    },
+    {
+      "date": "2026-07-29",
+      "total": 215,
+      "new": 4
+    },
+    {
+      "date": "2026-07-30",
+      "total": 220,
+      "new": 5
+    },
+    {
+      "date": "2026-07-31",
+      "total": 225,
+      "new": 5
+    },
+    {
+      "date": "2026-08-01",
+      "total": 227,
+      "new": 2
+    },
+    {
+      "date": "2026-08-02",
+      "total": 231,
+      "new": 4
+    },
+    {
+      "date": "2026-08-03",
+      "total": 236,
+      "new": 5
+    },
+    {
+      "date": "2026-08-04",
+      "total": 239,
+      "new": 3
+    },
+    {
+      "date": "2026-08-05",
+      "total": 244,
+      "new": 5
+    },
+    {
+      "date": "2026-08-06",
+      "total": 250,
+      "new": 6
+    },
+    {
+      "date": "2026-08-07",
+      "total": 254,
+      "new": 4
+    },
+    {
+      "date": "2026-08-08",
+      "total": 258,
+      "new": 4
+    },
+    {
+      "date": "2026-08-09",
+      "total": 262,
+      "new": 4
+    },
+    {
+      "date": "2026-08-10",
+      "total": 267,
+      "new": 5
+    },
+    {
+      "date": "2026-08-11",
+      "total": 273,
+      "new": 6
+    },
+    {
+      "date": "2026-08-12",
+      "total": 278,
+      "new": 5
+    },
+    {
+      "date": "2026-08-13",
+      "total": 283,
+      "new": 5
+    },
+    {
+      "date": "2026-08-14",
+      "total": 288,
+      "new": 5
+    },
+    {
+      "date": "2026-08-15",
+      "total": 290,
+      "new": 2
+    },
+    {
+      "date": "2026-08-16",
+      "total": 293,
+      "new": 3
+    },
+    {
+      "date": "2026-08-17",
+      "total": 297,
+      "new": 4
+    },
+    {
+      "date": "2026-08-18",
+      "total": 303,
+      "new": 6
+    },
+    {
+      "date": "2026-08-19",
+      "total": 309,
+      "new": 6
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Direct",
+      "visitors": 2054
+    },
+    {
+      "channel": "Referral",
+      "visitors": 1723
+    },
+    {
+      "channel": "Organic Search",
+      "visitors": 1127
+    },
+    {
+      "channel": "Social",
+      "visitors": 1325
+    },
+    {
+      "channel": "Email",
+      "visitors": 398
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$comment": "Lighthouse CI config. Run `npx @lhci/cli autorun` in CI after a preview deploy. Fails the build when the performance budget or key SEO/a11y assertions regress.",
+  "ci": {
+    "collect": {
+      "numberOfRuns": 3,
+      "url": [
+        "https://www.example-content.co/",
+        "https://www.example-content.co/p/the-first-1000-subscribers"
+      ],
+      "settings": {
+        "budgetPath": "./performance/budget.json",
+        "preset": "desktop"
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.9 }],
+        "categories:seo": ["error", { "minScore": 0.95 }],
+        "categories:accessibility": ["warn", { "minScore": 0.9 }],
+        "categories:best-practices": ["warn", { "minScore": 0.9 }],
+        "meta-description": "error",
+        "document-title": "error",
+        "canonical": "error",
+        "structured-data": "warn",
+        "is-crawlable": "error",
+        "robots-txt": "warn"
+      }
+    },
+    "upload": { "target": "temporary-public-storage" }
+  }
+}
