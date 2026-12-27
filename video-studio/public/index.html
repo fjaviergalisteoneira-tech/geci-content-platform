@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudio de vídeo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Estudio de vídeo</h1>
+    <button id="open-settings" class="quiet" type="button">Ajustes</button>
+  </header>
+
+  <main>
+    <form id="create" class="panel">
+      <section>
+        <h2>Foto</h2>
+        <label id="drop" class="drop">
+          <input id="file" type="file" accept="image/*" class="sr">
+          <img id="preview" alt="Foto elegida" hidden>
+          <span id="drop-text"><strong>Elige una foto</strong> o arrástrala aquí</span>
+        </label>
+      </section>
+
+      <section>
+        <h2>Dónde se genera</h2>
+        <div class="segmented">
+          <label><input type="radio" name="engine" value="fal" checked><span>API (de pago)</span></label>
+          <label><input type="radio" name="engine" value="comfy"><span>Mi ordenador</span></label>
+        </div>
+        <p id="engine-note" class="note"></p>
+      </section>
+
+      <section class="fields">
+        <label id="model-field">Modelo <select id="model"></select></label>
+        <label id="format-field" hidden>Formato <select id="format"></select></label>
+        <label>Duración <select id="duration"></select></label>
+      </section>
+
+      <section id="detail-field">
+        <label>Detalle opcional
+          <textarea id="detail" maxlength="500" rows="2" placeholder="Por ejemplo: fondo azul oscuro, cámara más lenta"></textarea>
+        </label>
+      </section>
+
+      <p id="form-error" class="error" role="alert"></p>
+      <button id="submit" class="primary" type="submit">Crear vídeo</button>
+      <p id="cost" class="note"></p>
+    </form>
+
+    <div class="content">
+      <section>
+        <div class="bar">
+          <h2>Plantillas</h2>
+          <div id="filters" class="filters" role="group" aria-label="Categoría"></div>
+        </div>
+        <div id="templates" class="templates" role="radiogroup" aria-label="Plantillas"></div>
+      </section>
+      <section>
+        <h2>Tus vídeos</h2>
+        <p id="offline" class="error" role="status" hidden>La app no responde. Comprueba que su ventana sigue abierta.</p>
+        <div id="jobs" class="jobs"></div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="settings">
+    <form id="settings-form" method="dialog">
+      <h2>Ajustes</h2>
+      <label>Clave de fal.ai
+        <input id="fal-key" type="password" autocomplete="off" spellcheck="false">
+      </label>
+      <p id="key-note" class="note"></p>
+      <label>Dirección de ComfyUI
+        <input id="comfy-url" type="text" spellcheck="false">
+      </label>
+      <h3>Tu equipo</h3>
+      <p id="machine" class="note"></p>
+      <p id="settings-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button id="close-settings" class="quiet" type="button">Cerrar</button>
+        <button class="primary" type="submit">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
