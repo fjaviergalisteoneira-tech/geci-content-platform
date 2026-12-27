@@ -8,6 +8,7 @@ import { createStore } from './store.mjs';
 import { createJobs } from './jobs.mjs';
 import { createFal, MODELS, EFFECT_MODEL, PRICES_DATE } from './engines/fal.mjs';
 import { createComfy, LOCAL_MODEL, FORMATS } from './engines/comfy.mjs';
+import { imageType } from './image.mjs';
 import { getTemplate, publicTemplates } from './templates.mjs';
 
 const PUBLIC = fileURLToPath(new URL('../public/', import.meta.url));
@@ -37,12 +38,6 @@ async function readJson(req) {
   try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { throw new UserError('JSON no válido'); }
   if (!body || typeof body !== 'object') throw new UserError('JSON no válido');
   return body;
-}
-
-function imageType(bytes) {
-  if (bytes.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff]))) return 'image/jpeg';
-  if (bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'image/png';
-  return null;
 }
 
 // GPU NVIDIA según el controlador; null si no hay o no se puede saber.

@@ -40,3 +40,13 @@ Necesita una gráfica con unos 8 GB de VRAM como mínimo y unos 17 GB de disco.
 
 Sin dependencias. `npm test` ejecuta las pruebas con un fal.ai simulado. Las plantillas están en
 `src/templates.mjs` y los modelos en `src/engines/`.
+
+## Versión web para el móvil
+
+`web/` y `api/` son la versión para iPhone, desplegada en Vercel (proyecto `geci-video-studio`, con
+`video-studio/` como raíz). Usa solo la API de fal.ai. Necesita dos variables de entorno:
+
+- `FAL_KEY`: la clave de fal.ai. No sale del servidor.
+- `APP_PASSWORD`: contraseña de acceso, de 12 caracteres como mínimo. Cambiarla cierra todas las sesiones.
+
+La lista de vídeos se guarda en el navegador y fal.ai borra cada vídeo a los 30 días.

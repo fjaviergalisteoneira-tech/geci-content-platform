@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estudio de vídeo</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1>Estudio de vídeo</h1></header>
+
+  <p id="notice" class="box error" role="alert" hidden></p>
+
+  <form id="login" class="box" hidden>
+    <input type="text" autocomplete="username" value="estudio" hidden>
+    <label>Contraseña <input id="password" type="password" autocomplete="current-password" required></label>
+    <p id="login-error" class="error" role="alert"></p>
+    <button class="primary" type="submit">Entrar</button>
+  </form>
+
+  <main id="studio" hidden>
+    <form id="create">
+      <section class="box">
+        <h2>1. Foto</h2>
+        <label id="drop" class="drop">
+          <input id="file" type="file" accept="image/*" class="sr">
+          <img id="preview" alt="Foto elegida" hidden>
+          <span id="drop-text">Toca para elegir una foto</span>
+        </label>
+      </section>
+
+      <section class="box">
+        <h2>2. Plantilla</h2>
+        <div id="filters" class="filters" role="group" aria-label="Categoría"></div>
+        <div id="templates" class="templates" role="radiogroup" aria-label="Plantillas"></div>
+      </section>
+
+      <section class="box">
+        <h2>3. Vídeo</h2>
+        <div class="row">
+          <label>Modelo <select id="model"></select></label>
+          <label>Duración <select id="duration"></select></label>
+        </div>
+        <label id="detail-field">Detalle opcional
+          <textarea id="detail" maxlength="500" rows="2" placeholder="Por ejemplo: cámara más lenta"></textarea>
+        </label>
+        <p id="form-error" class="error" role="alert"></p>
+        <button id="submit" class="primary" type="submit">Crear vídeo</button>
+        <p id="cost" class="note"></p>
+      </section>
+    </form>
+
+    <section>
+      <h2>Tus vídeos</h2>
+      <div id="jobs" class="jobs"></div>
+      <p class="note">La lista se guarda solo en este navegador. fal.ai borra cada vídeo a los 30 días: guarda en Fotos los que quieras conservar.</p>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

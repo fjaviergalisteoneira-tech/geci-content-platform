@@ -1,0 +1,1 @@
+{ "name": "Estudio de vídeo", "short_name": "Vídeos", "lang": "es", "start_url": "/", "display": "standalone", "background_color": "#f4f5f3", "theme_color": "#0b6b4b", "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png" }] }

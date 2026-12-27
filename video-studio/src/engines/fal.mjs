@@ -61,6 +61,8 @@ export function createFal({ getKey, queueUrl = 'https://queue.fal.run', restUrl 
   }
 
   return {
+    upload,
+
     async prepare(job, { bytes, type, template }) {
       const image = await upload(bytes, type);
       return buildRequest({ template, modelId: job.model, duration: job.duration, detail: job.detail, image });
@@ -70,7 +72,9 @@ export function createFal({ getKey, queueUrl = 'https://queue.fal.run', restUrl 
     async submit(job, prepared) {
       try {
         const res = await requestJson(`${queueUrl}/${prepared.endpoint}`, {
-          method: 'POST', headers: headers(), body: JSON.stringify(prepared.input), timeout: 60_000,
+          method: 'POST', body: JSON.stringify(prepared.input), timeout: 60_000,
+          // El vídeo generado se borra de fal.ai a los 30 días.
+          headers: { ...headers(), 'X-Fal-Object-Lifecycle-Preference': JSON.stringify({ expiration_duration_seconds: 30 * 86400 }) },
         });
         if (!res.request_id) throw new HttpError('fal.ai no devolvió identificador de la petición');
         return { remoteId: res.request_id, endpoint: prepared.endpoint };
